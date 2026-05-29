@@ -1,0 +1,18 @@
+# Next.js
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Env files
+.env
+.env.local
+.env*.local
+
+# Build artifacts
+next-env.d.ts
+
+# IDE
+.DS_Store
+*.swp
